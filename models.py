@@ -1,3 +1,6 @@
+from config import MIN_PRICE
+
+
 class Bike:
     def __init__(self, number, station, minutes):
      if not number:
@@ -13,3 +16,6 @@ class Bike:
             f"Станция: {self._station}\n"
             f"Уақыты: {self._minutes} минут"
         )
+
+    def price(self):
+        return max(MIN_PRICE, self._minutes)
