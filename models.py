@@ -1,0 +1,12 @@
+class Bike:
+    def __init__(self, number, station, minutes):
+        self._number = number
+        self._station = station
+        self._minutes = minutes
+
+    def __str__(self):
+        return (
+            f"Велосипед: {self._number}\n"
+            f"Станция: {self._station}\n"
+            f"Уақыты: {self._minutes} минут"
+        )
