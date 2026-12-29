@@ -1,5 +1,8 @@
 class Bike:
     def __init__(self, number, station, minutes):
+     if not number:
+        raise ValueError("Велосипед нөмірі бос болмауы керек")
+
         self._number = number
         self._station = station
         self._minutes = minutes
